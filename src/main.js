@@ -99,7 +99,7 @@ function bar() {
   const acts = $('acts'); acts.hidden = !rest.length;
   acts.replaceChildren(...rest.map(b => { const e = document.createElement('button'); e.type = 'button'; e.className = 'act ' + (b.cls || ''); e.innerHTML = b.html || ''; if (!b.html) e.textContent = b.label; e.disabled = !mine || !!b.off; e.onclick = () => choose(b.a); return e; }));
   const tray = $('tray'), t = play.tray?.(G, me, mine, choose); tray.hidden = !t || !t.length; if (t) tray.replaceChildren(...t);
-  const info = $('info'), x = play.info?.(G, me, name); info.hidden = !x; if (x) info.innerHTML = x;
+  const info = $('info'), x = play.info?.(G, me, name); info.hidden = !x; if (x) { info.innerHTML = x; const sc = $('score'); info.style.left = sc.offsetLeft + 'px'; info.style.top = sc.offsetTop + sc.offsetHeight + 12 + 'px'; info.style.width = sc.offsetWidth + 'px'; }
 }
 let localClock = null; const TURN_MS = 30_000; // nobody may think longer than this offline
 function paintClock() { // time left for the current player
