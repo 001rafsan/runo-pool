@@ -1,0 +1,7 @@
+{
+  "appId": "io.github.rafsan.runopool",
+  "appName": "RUNO Pool",
+  "webDir": "app-dist",
+  "android": { "backgroundColor": "#000000", "allowMixedContent": false },
+  "server": { "androidScheme": "https", "url": "https://001rafsan.github.io/runo-pool/", "errorPath": "offline.html" }
+}
