@@ -1,6 +1,9 @@
 // What the menu, the rules page and the cards of RUNO Pool say and look like
 const BALL = { 1: 'y', 2: 'b', 3: 'r', 4: 'p', 5: 'o', 6: 'g', 7: 'r', 8: 'k' };
 export default {
+  // the menu's mood (vibe.js) and the game's own place (public/home)
+  vibe: { name: 'pool', motif: 'smoke', start: 'ব্রেক শট', line: 'আলো নেভানো হলঘর, সবুজ টেবিল', vars: { hot: '#2fe08a', ink: '#002614', r: '8px', skew: '0deg', track: '-.01em' }, keys: [['Enter', 'শুরু'], ['← →', 'কতজন'], ['Esc', 'মেনু']] },
+  home: { bg: '#07070a', ember: '#a8ffd0', glow: [0.2, 0.9, 0.5], core: [0.8, 1, 0.85] },
   key: 'pool', tag: 'POOL', top: '8 BALL', piece: 'বল',
   showcase: [['y', '1'], ['b', '2'], ['r', '3'], ['k', '8'], ['p', '4'], ['o', '5'], ['g', '6'], ['b', '10'], ['y', '9'], ['x', 'back']],
   toss: [['y', '1'], ['b', '2'], ['r', '3'], ['p', '4'], ['o', '5'], ['g', '6'], ['k', '8'], ['y', '9']],
